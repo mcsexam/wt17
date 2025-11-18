@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Box Model Solution</title>
+<style>
+body {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background-color: #f0f0f0;
+font-family: Arial, sans-serif;
+}
+.outer-box {
+width: 400px;
+height: 400px;
+background-color: orange;
+padding: 25px;
+box-sizing: border-box;
+}
+.middle-box {
+width: 100%;
+height: 100%;
+background-color: yellow;
+border: 2px solid black;
+padding: 20px;
+box-sizing: border-box;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.text-box {
+border: 1px solid black;
+padding: 10px 15px;
+text-align: center;
+background-color: white;
+}
+.text-box-1 {
+margin-bottom: 20px;
+}
+</style>
+</head>
+<body>
+<div class="outer-box">
+<div class="middle-box">
+<div class="text-box text-box-1">
+M.Sc (Computer Sci)
+</div>
+<div class="text-box text-box-2">
+Academic Year<br>2025-26
+</div>
+</div>
+</div>
+</body>
+</html>
